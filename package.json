@@ -1,0 +1,29 @@
+{
+  "name": "nextjs-fullstack-template",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint . --ext .ts,.tsx",
+    "prisma:generate": "prisma generate",
+    "migrate:dev": "prisma migrate dev --name init"
+  },
+  "dependencies": {
+    "next": "^15.0.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "@prisma/client": "^5.0.0",
+    "prisma": "^5.0.0",
+    "next-auth": "^4.22.1"
+  },
+  "devDependencies": {
+    "typescript": "^5.1.0",
+    "eslint": "^8.0.0",
+    "prettier": "^2.8.0",
+    "tailwindcss": "^4.0.0",
+    "postcss": "^8.0.0",
+    "autoprefixer": "^10.0.0"
+  }
+}
